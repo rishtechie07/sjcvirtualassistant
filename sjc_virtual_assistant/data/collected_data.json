@@ -1,0 +1,209 @@
+{
+ "collected_on": "2026-12-15",
+ "note": "Only facts found on official SJC pages/prospectuses. Anything missing is left empty on purpose.",
+ "departments": {
+  "source_url": "https://sjctni.edu/aboutus/AnnualReports/2022-2023.pdf",
+  "names": [
+   "Biochemistry",
+   "Biotechnology",
+   "Botany",
+   "Computer Science",
+   "Data Science",
+   "Information Technology",
+   "Mathematics",
+   "Statistics",
+   "Tamil",
+   "English",
+   "French",
+   "Hindi",
+   "Sanskrit",
+   "History",
+   "Business Administration",
+   "Commerce",
+   "Commerce Honours",
+   "Commerce Computer Application",
+   "Economics",
+   "Human Resource Management",
+   "Chemistry",
+   "Electronics",
+   "Physics"
+  ]
+ },
+ "courses": [
+  {
+   "course_name": "B.Com. Business Analytics",
+   "course_level": "UG",
+   "note": "Introduced 2024"
+  },
+  {
+   "course_name": "B.Com. Strategic Finance",
+   "course_level": "UG",
+   "note": "Introduced 2024"
+  },
+  {
+   "course_name": "B.Sc. Artificial Intelligence",
+   "course_level": "UG",
+   "note": "Introduced 2024"
+  },
+  {
+   "course_name": "M.Sc. Artificial Intelligence",
+   "course_level": "PG",
+   "note": "Introduced 2024"
+  },
+  {
+   "course_name": "M.Sc. Viscom",
+   "course_level": "PG",
+   "note": "Introduced 2024"
+  },
+  {
+   "course_name": "B.Sc. Biotechnology",
+   "course_level": "UG",
+   "note": "Introduced 2025"
+  },
+  {
+   "course_name": "B.Sc. Physical Education, Health Education and Sports",
+   "course_level": "UG",
+   "note": "Introduced 2025"
+  }
+ ],
+ "courses_source_url": "https://www.sjctni.edu/",
+ "college_information": [
+  {
+   "category": "history",
+   "title": "History",
+   "description": "St. Joseph's College was founded by the Jesuits in 1844 at Nagappattinam and shifted to Tiruchirappalli in 1883. English, Economics, Mathematics and French were introduced in 1844, and Tamil in 1858.",
+   "source_url": "https://admission.sjctni.edu/ug/pdf/SJC_Prospectus_2025-26.pdf"
+  },
+  {
+   "category": "vision",
+   "title": "Vision",
+   "description": "Forming globally competent, committed, compassionate and holistic persons, to be men and women for others, promoting a just society.",
+   "source_url": "https://sjctni.edu/aboutus.jsp?p=intro"
+  },
+  {
+   "category": "principal",
+   "title": "Principal",
+   "description": "The Principal of St. Joseph's College is Rev. Dr. S. Mariadoss SJ (as printed in the 2025-26 prospectus).",
+   "source_url": "https://admission.sjctni.edu/ug/pdf/SJC_Prospectus_2025-26.pdf"
+  },
+  {
+   "category": "accreditation",
+   "title": "Accreditation and ranking",
+   "description": "Accredited at A++ by NAAC (Cycle IV), a College with Special Heritage Status and a College with Potential for Excellence (2022-23 prospectus). Ranked 25 in the NIRF India Rankings 2024 (2025-26 prospectus).",
+   "source_url": "https://admission.sjctni.edu/ug/pdf/SJC_Prospectus_2025-26.pdf"
+  },
+  {
+   "category": "placement",
+   "title": "Training and Placement",
+   "description": "The college conducts special training programmes for placement through its Training & Placement section.",
+   "source_url": "https://www.sjctni.edu/"
+  },
+  {
+   "category": "contact",
+   "title": "Contact details",
+   "description": "St. Joseph's College (Autonomous), Tiruchirappalli - 620002, Tamil Nadu. Phone: 0431 2700320. Email: college@mail.sjctni.edu. (Taken from the 2019-20 yearly status report; please verify before relying on it.)",
+   "source_url": "https://www.sjctni.edu/IQAC/aqar/2019-2020.pdf"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "Newton Natural History Museum",
+   "description": "Established in 1881; houses rare specimens, artefacts, geological materials, rock particles, numismatics and philately.",
+   "source_url": "https://sjctni.edu/img/SJCProspectus2020-2021.pdf"
+  },
+  {
+   "facility_name": "Rapinat Herbarium",
+   "description": "A university college herbarium (international acronym RHT), organised since 1967.",
+   "source_url": "https://www.sjctni.edu/"
+  },
+  {
+   "facility_name": "Centres for Instrumentation, Computation, Information and Communication",
+   "description": "The college has centres for Instrumentation, Computation, Information, Communication and Academic Institutes.",
+   "source_url": "https://www.sjctni.edu/"
+  }
+ ],
+ "admissions": [
+  {
+   "programme_name": "All programmes",
+   "application_process": "Prospectus and admission details are published on the official admission portal: https://admission.sjctni.edu/",
+   "source_url": "https://admission.sjctni.edu/ug/pdf/SJC_Prospectus_2025-26.pdf"
+  }
+ ],
+ "hods": [
+  {
+   "dept": "Data Science",
+   "name": "Dr. L. Arockiam (per official SJC document; may have changed - please verify)",
+   "source_url": "https://ns1.sjctni.edu/Department/ds_events.jsp"
+  },
+  {
+   "dept": "Information Technology",
+   "name": "Dr. S. Hendry Leo Kanickam (per official SJC document; may have changed - please verify)",
+   "source_url": "https://exam1.sjctni.edu/Department/StaffProfile/T07IT01.pdf"
+  },
+  {
+   "dept": "English",
+   "name": "Dr. V. Jayapaul (per official SJC document; may have changed - please verify)",
+   "source_url": "https://www.sjctni.edu/Department/StaffProfile/T01EN06.pdf"
+  }
+ ],
+ "faculty": [
+  {
+   "dept": "Computer Science",
+   "name": "Dr. V. Jude Nirmal",
+   "designation": "Assistant Professor",
+   "email": "judenirmal_cs1@mail.sjctni.edu",
+   "profile_url": "https://vidwan.inflibnet.ac.in//profile/482414",
+   "source_url": "https://exam1.sjctni.edu/Department/StaffProfile/T05CS09.pdf"
+  },
+  {
+   "dept": "Computer Science",
+   "name": "Dr. J. Antony John Prabu",
+   "designation": "Assistant Professor",
+   "qualifications": "MCA, MCTS, M.Phil., Ph.D",
+   "source_url": "https://sjctni.edu/Department/StaffProfile/T10CS22.pdf"
+  },
+  {
+   "dept": "Computer Science",
+   "name": "Dr. A. Vimal Jerald",
+   "designation": "Assistant Professor",
+   "email": "vimaljerald_cs2@mail.sjctni.edu",
+   "source_url": "https://naac.sjctni.edu/AQAR_2021_22/c6/6.3.3/Addl/AQAR_2021_22_6.3.3.pdf"
+  },
+  {
+   "dept": "Computer Science",
+   "name": "Dr. A. Aloysius",
+   "designation": "Assistant Professor",
+   "source_url": "https://naac.sjctni.edu/AQAR_2023_24/c6/6.3.4/Addl/AQAR_2023_24_6.3.4_STC.pdf"
+  },
+  {
+   "dept": "Computer Science",
+   "name": "Dr. B. Rex Cyril",
+   "source_url": "https://naac.sjctni.edu/AQAR_2021_22/c6/6.3.3/Addl/AQAR_2021_22_6.3.3.pdf"
+  },
+  {
+   "dept": "Computer Science",
+   "name": "Prof. Joe Irudhaya Raj",
+   "designation": "Associate Professor",
+   "source_url": "https://ns1.sjctni.edu/Department/ds_events.jsp"
+  },
+  {
+   "dept": "Data Science",
+   "name": "Dr. L. Arockiam",
+   "designation": "Head of the Department",
+   "source_url": "https://ns1.sjctni.edu/Department/ds_events.jsp"
+  },
+  {
+   "dept": "Information Technology",
+   "name": "Dr. S. Hendry Leo Kanickam",
+   "designation": "Assistant Professor & Head of the Department",
+   "source_url": "https://exam1.sjctni.edu/Department/StaffProfile/T07IT01.pdf"
+  },
+  {
+   "dept": "English",
+   "name": "Dr. V. Jayapaul",
+   "designation": "Associate Professor & Head of the Department",
+   "email": "jayapaul_en1@mail.sjctni.edu",
+   "source_url": "https://www.sjctni.edu/Department/StaffProfile/T01EN06.pdf"
+  }
+ ]
+}

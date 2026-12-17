@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+<main class="page">
+<section class="hero">
+  <div id="orb" class="orb" data-state="idle" aria-hidden="true"><span class="orb-core">SJC</span>
+    <span class="wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+  <h1>Hello! Welcome to SJC.</h1>
+  <p class="sub">Your College, One Conversation Away.</p>
+  <p class="lead">Ask anything about St. Joseph's College. Get quick answers about departments, courses, admissions, faculty, facilities, and more.</p>
+  <div class="cards">
+    <button class="qcard" data-q="List the departments">Explore Departments</button>
+    <button class="qcard" data-q="Tell me about admission">Admission Information</button>
+    <button class="qcard" data-q="Find faculty">Find Faculty</button>
+    <button class="qcard" data-q="What courses are available?">Available Courses</button>
+    <button class="qcard" data-q="What are the college facilities?">College Facilities</button>
+    <button class="qcard" data-q="Tell me about placement">Placement Information</button>
+    <button class="qcard" data-q="What are the contact details?">Contact Details</button>
+  </div>
+</section>
+
+<section class="chat" id="chat">
+  <div class="chat-tools">
+    <button id="voiceModeBtn" class="tool">Voice Assistant Mode</button>
+    <button id="stopBtn" class="tool danger" hidden>Stop</button>
+    <label class="tool"><input type="checkbox" id="autoSpeak"> Speak answers</label>
+    <label class="tool">Language
+      <select id="langSelect"><option value="en-IN">English</option><option value="ta-IN">Tamil</option></select></label>
+    <button id="clearBtn" class="tool">Clear chat</button>
+  </div>
+  <p id="status" class="status" role="status" aria-live="polite">Type a question or press the microphone.</p>
+  <div id="messages" class="messages" aria-live="polite">
+    <div class="msg bot"><div class="bubble">Hello! Welcome to St. Joseph's College. How can I help you?</div></div>
+  </div>
+  <div id="typing" class="typing" hidden><i></i><i></i><i></i></div>
+  <div class="inputbar">
+    <input id="userInput" type="text" maxlength="300" placeholder="Ask about SJC..." autocomplete="off">
+    <button id="micBtn" class="mic" aria-label="Speak your question">Mic</button>
+    <button id="sendBtn" class="send">Send</button>
+  </div>
+</section>
+</main>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+<script src="{{ url_for('static', filename='js/voice.js') }}"></script>
+{% endblock %}

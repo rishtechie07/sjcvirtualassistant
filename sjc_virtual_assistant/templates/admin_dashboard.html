@@ -1,0 +1,40 @@
+{% extends "base.html" %}{% block title %}Admin{% endblock %}{% block content %}
+<main class="page admin">
+<aside class="sidebar">
+  <a href="{{ url_for('admin_dashboard') }}">Overview</a>
+  {% for key in tables %}<a href="{{ url_for('admin_table', name=key) }}">{{ key|capitalize }}</a>{% endfor %}
+  <a href="{{ url_for('admin_history') }}">Chat history</a>
+</aside>
+<section class="admin-main">
+{% for m in get_flashed_messages() %}<p class="flash">{{ m }}</p>{% endfor %}
+
+{% if page == "home" %}
+  <h1>Dashboard</h1>
+  <div class="stats">{% for k, n in counts.items() %}<div class="stat"><b>{{ n }}</b>{{ k|capitalize }}</div>{% endfor %}</div>
+  <p>Change the default admin password in the admins table before deploying.</p>
+
+{% elif page == "history" %}
+  <h1>Chat history</h1>
+  <div class="scroll"><table><tr><th>Time</th><th>Question</th><th>Answer</th></tr>
+  {% for r in rows %}<tr><td>{{ r.created_at }}</td><td>{{ r.user_question }}</td><td>{{ r.assistant_response }}</td></tr>{% endfor %}</table></div>
+
+{% else %}
+  <h1>{{ name|capitalize }}</h1>
+  <form method="post" class="form">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    {% if edit_row %}<input type="hidden" name="record_id" value="{{ edit_row[pk] }}">{% endif %}
+    {% for c in cols %}<label>{{ c.replace('_', ' ') }}
+      <input name="{{ c }}" value="{{ edit_row[c] if edit_row and edit_row[c] is not none else '' }}"></label>{% endfor %}
+    <button class="send">{{ 'Save changes' if edit_row else 'Add record' }}</button>
+  </form>
+  <div class="scroll"><table>
+    <tr>{% for c in cols %}<th>{{ c.replace('_', ' ') }}</th>{% endfor %}{% if rows and rows[0].keys()|length > cols|length + 1 %}<th>updated</th>{% endif %}<th></th></tr>
+    {% for r in rows %}<tr>
+      {% for c in cols %}<td>{{ r[c] if r[c] is not none else '' }}</td>{% endfor %}
+      {% if 'updated_at' in r.keys() %}<td>{{ r['updated_at'] or '' }}</td>{% endif %}
+      <td class="actions"><a href="{{ url_for('admin_table', name=name, edit=r[pk]) }}">Edit</a>
+        <form method="post" action="{{ url_for('admin_delete', name=name, record_id=r[pk]) }}" onsubmit="return confirm('Delete this record?')">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="link">Delete</button></form></td>
+    </tr>{% endfor %}</table></div>
+{% endif %}
+</section></main>{% endblock %}
